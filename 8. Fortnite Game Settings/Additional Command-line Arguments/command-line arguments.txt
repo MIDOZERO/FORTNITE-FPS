@@ -1,0 +1,7 @@
+Open Epic Games Launcher on your computer.
+Click on your profile picture or username at the top right corner of the launcher to access your profile.
+From the dropdown menu, select "Settings." This will open the settings window.
+In the settings window, scroll down until you find the list of your installed games. Locate the specific game you want to modify and click on it.
+After clicking on the game, you should see an option labeled "Additional Command Line Arguments" or something similar. This is where you'll add the command line arguments
+In the box provided for "Additional Command Line Arguments," paste the following command line arguments:
+-limitclientticks -nosplash -useallavaliablecores

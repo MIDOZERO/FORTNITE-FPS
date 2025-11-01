@@ -1,0 +1,1 @@
+Command : "powercfg -import C:\HT_Idle_Enabled.pow" 
